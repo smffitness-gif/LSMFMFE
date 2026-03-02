@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance</title>
+    <link rel="stylesheet" href="atten.css">
+</head>
+<body>
+
+<div class="top">
+    <h2 id="title"></h2>
+    <button onclick="logout()">Logout</button>
+</div>
+
+<div class="card">
+    <table id="table">
+        <tr>
+            <th>Name</th>
+            <th>Present</th>
+            <th>Absent</th>
+        </tr>
+    </table>
+
+    <button onclick="saveAttendance()">Save Attendance</button>
+    <button onclick="goReport()">View Report</button>
+</div>
+
+<script src="atten.js"></script>
+</body>
+</html>

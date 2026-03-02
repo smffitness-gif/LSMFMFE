@@ -1,0 +1,62 @@
+body{
+    margin:0;
+    font-family:Segoe UI;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    color:white;
+}
+
+.center{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.card{
+    background:white;
+    color:black;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+    text-align:center;
+}
+
+select,button{
+    padding:10px;
+    margin:10px;
+    width:200px;
+    border-radius:6px;
+    border:none;
+}
+
+button{
+    background:#667eea;
+    color:white;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#5563d6;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+}
+
+th,td{
+    border:1px solid #ddd;
+    padding:10px;
+}
+
+th{
+    background:#667eea;
+    color:white;
+}
+
+.top{
+    display:flex;
+    justify-content:space-between;
+    padding:15px;
+}
